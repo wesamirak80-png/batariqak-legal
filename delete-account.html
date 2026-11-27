@@ -1,0 +1,35 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حذف الحساب | Delete account — بطريقك Batariqak</title><style>body{margin:0;background:#eef2f0;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;color:#12201c;line-height:1.75}
+main{max-width:720px;margin:0 auto;padding:20px 18px 60px}header{background:#0b5d4b;color:#fff;padding:18px}
+header div{max-width:720px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}header b{font-size:22px}
+button{border:1px solid #ffffff88;background:transparent;color:#fff;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}
+h1{font-size:24px;margin:.6em 0 .2em}h2{font-size:18px;margin:1.4em 0 .3em;color:#0b5d4b}p,li{font-size:16px}small{color:#5d6f69}
+a{color:#0b5d4b}nav a{margin-inline-end:14px}[hidden]{display:none!important}
+.box{background:#fff;border-radius:12px;padding:14px 16px;margin:12px 0;border:1px solid #d5e1dc}</style></head><body>
+<header><div><b>بطريقك · Batariqak</b><button id="sw" type="button">English</button></div></header><main>
+<nav><a href="index.html">الرئيسية</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="delete-account.html">حذف الحساب</a></nav>
+<section id="ar">
+<h1>حذف الحساب في «بطريقك»</h1><small>آخر تحديث: 2026-11-28</small>
+<p>هذه الصفحة تخص تطبيق «بطريقك» (Batariqak) من المطوّر وسام علي محيبس.</p>
+<h2>الطريقة الأولى: من داخل التطبيق</h2><ol><li>افتح التطبيق وسجّل الدخول.</li><li>ادخل على «الحساب».</li><li>اضغط «حذف الحساب» وأكّد.</li></ol>
+<h2>الطريقة الثانية: بدون التطبيق</h2>
+<div class="box"><p>أرسل رسالة إلى <a href="mailto:batariqak@gmail.com?subject=Delete%20my%20account">batariqak@gmail.com</a> من نفس البريد المسجّل بحسابك، بعنوان «حذف حسابي»، واذكر اسمك ورقم هاتفك المسجّل. ننفّذ الطلب خلال 7 أيام ونرسل لك تأكيداً.</p></div>
+<h2>ما الذي يُحذف</h2><ul><li>الاسم، ورقم الهاتف، والبريد، والجنس، وصورة الهوية.</li><li>الرحلات المنشورة والحجوزات والرسائل والتقييمات المرتبطة بحسابك.</li></ul>
+<h2>ما قد نحتفظ به ولمدته</h2><ul><li>سجل البلاغات والحظر: حتى سنة واحدة لمنع عودة المخالفين وحماية المستخدمين.</li><li>سجل المستحقات المالية غير المسددة: حتى تسويتها أو حسب ما يفرضه القانون.</li></ul>
+<p>تُحذف بقية البيانات نهائياً خلال 30 يوماً من الطلب.</p>
+</section>
+<section id="en" hidden>
+<h1>Delete your Batariqak account</h1><small>Last updated: 2026-11-28</small>
+<p>This page applies to the Batariqak app by developer Wesam Ali Muhaibis.</p>
+<h2>Option 1: in the app</h2><ol><li>Open the app and sign in.</li><li>Go to "Profile".</li><li>Tap "Delete account" and confirm.</li></ol>
+<h2>Option 2: without the app</h2>
+<div class="box"><p>Email <a href="mailto:batariqak@gmail.com?subject=Delete%20my%20account">batariqak@gmail.com</a> from your account's email address with the subject "Delete my account", including your name and registered phone. We process requests within 7 days and confirm by email.</p></div>
+<h2>What is deleted</h2><ul><li>Name, phone, email, gender and ID photo.</li><li>Your published trips, bookings, messages and ratings.</li></ul>
+<h2>What may be kept, and for how long</h2><ul><li>Reports and ban records: up to 1 year, to keep banned users out and protect others.</li><li>Unpaid dues records: until settled or as required by law.</li></ul>
+<p>All other data is permanently deleted within 30 days of the request.</p>
+</section></main><script>
+const b=document.getElementById('sw'),ar=document.getElementById('ar'),en=document.getElementById('en');
+function set(l){const e=l==='en';ar.hidden=e;en.hidden=!e;document.documentElement.lang=l;document.documentElement.dir=e?'ltr':'rtl';b.textContent=e?'العربية':'English';try{localStorage.setItem('lang',l)}catch(_){}}
+b.onclick=()=>set(ar.hidden?'ar':'en');
+let l=new URLSearchParams(location.search).get('lang');if(!l){try{l=localStorage.getItem('lang')}catch(_){}}set(l==='en'?'en':'ar');
+</script></body></html>
